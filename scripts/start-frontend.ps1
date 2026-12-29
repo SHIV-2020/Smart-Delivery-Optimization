@@ -1,0 +1,1 @@
+$ErrorActionPreference = "Stop"\nSet-Location "$PSScriptRoot\\..\\frontend"\nnpm install\nnpm run dev\n

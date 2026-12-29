@@ -1,0 +1,1 @@
+$ErrorActionPreference = "Stop"\nSet-Location "$PSScriptRoot\\..\\backend"\nmvn spring-boot:run\n

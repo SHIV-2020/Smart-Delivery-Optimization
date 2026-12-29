@@ -1,0 +1,14 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: logismart-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-ChangeThisLocalPassword}
+      MYSQL_DATABASE: logismart
+    ports:
+      - "3306:3306"
+    volumes:
+      - logismart_db:/var/lib/mysql
+volumes:
+  logismart_db:

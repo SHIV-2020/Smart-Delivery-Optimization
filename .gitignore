@@ -1,0 +1,17 @@
+# Java
+backend/target/
+*.class
+*.log
+# React / Node
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+# Secrets and local config
+.env
+.env.*
+!.env.example
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
