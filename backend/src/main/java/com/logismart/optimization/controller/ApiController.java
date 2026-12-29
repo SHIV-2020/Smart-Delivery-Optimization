@@ -2,7 +2,7 @@ package com.logismart.optimization.controller;
 import com.logismart.optimization.service.OptimizationService;
 import org.springframework.web.bind.annotation.*;
 import java.util.Map;
-@RestController @RequestMapping("/api") @CrossOrigin(origins="http://localhost:5173")
+@RestController @RequestMapping("/api") @CrossOrigin(origins="http://localhost:5174")
 public class ApiController {
  private final OptimizationService service;
  public ApiController(OptimizationService service){this.service=service;}
