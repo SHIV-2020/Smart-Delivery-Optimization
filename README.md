@@ -21,7 +21,7 @@ Smart_Delivery_Optimization_Project/
 └── docker-compose.yml       # Optional local MySQL container
 ```
 
-## What the prototype does
+## How the Optimization Works
 1. Reads the delivery orders, vehicle master and zone distance matrix stored in MySQL.
 2. Sorts orders by priority (High, Medium, Low), then heavier packages first.
 3. Filters vehicles by availability, matching origin hub, required vehicle type and per-order capacity.
@@ -30,11 +30,11 @@ Smart_Delivery_Optimization_Project/
 6. Compares the result with `Existing_Planned_Distance_Km` and estimates cost using `Cost_per_Km_INR`.
 
 ## Dataset-derived reference results
-- Orders: 1,800; vehicles: 52; available vehicles: 46.
+- Orders: 1,800; vehicles: 52; available vehicles: 47.
 - Baseline planned distance: 77,598.98 km.
 - Matrix-based optimized distance: 51,835.23 km.
 - Distance reduction: 33.20%.
-- Baseline estimated cost: ₹789,636.39; matrix-based estimate: ₹527,223.59.
+- Baseline estimated cost: ₹789,636.39; matrix-based estimate: ₹527,223.60.
 - Historical average delay: 8.76 minutes; historical on-time rate: 67.89%.
 - All 1,800 orders have at least one available vehicle meeting hub/type/per-order capacity in this dataset.
 
