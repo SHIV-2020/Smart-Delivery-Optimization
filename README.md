@@ -1,6 +1,6 @@
 # Smart Delivery Route and Resource Optimization System
 
-A minor-project prototype for LogiSmart India. It uses the supplied 1,800-order competitor dataset, 52-vehicle fleet and 12-location distance matrix.
+**LogiSmart** is a Smart Delivery Route and Resource Optimization System developed using Java, Spring Boot, React, and MySQL. The project analyzes delivery orders, vehicle availability, and distance data to optimize vehicle allocation and estimate delivery distance and transportation costs.
 
 ## Technology
 - Java 17, Spring Boot 3.3, Maven, JDBC
